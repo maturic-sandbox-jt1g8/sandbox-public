@@ -1,2 +1,0 @@
-token=ghp_MTRCANARY3sjKRz12ROmiyzVtf9NTfAqG23J
-endpoint: https://hjobprobe01.corp.ca2-fixture.internal/health
